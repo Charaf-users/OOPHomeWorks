@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\vectorToAddingCls\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7DD1A49E-3867-4C7D-9255-CE1B74C53568}|vectorToAddingCls.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\vectorToAddingCls\\vectorToAddingCls.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{7DD1A49E-3867-4C7D-9255-CE1B74C53568}|vectorToAddingCls.vcxproj|solutionrelative:vectorToAddingCls.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "vectorToAddingCls.cpp",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\vectorToAddingCls\\vectorToAddingCls.cpp",
+              "RelativeDocumentMoniker": "vectorToAddingCls.cpp",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\vectorToAddingCls\\vectorToAddingCls.cpp*",
+              "RelativeToolTip": "vectorToAddingCls.cpp*",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAACMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-11T14:16:51.133Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

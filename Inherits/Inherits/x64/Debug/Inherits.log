@@ -1,0 +1,7 @@
+﻿  Inherits.cpp
+C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\Inherits\Inherits.cpp(2,10): warning C4067: jetons inattendus après la directive du préprocesseur - saut de ligne attendu
+C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\Inherits\Inherits.cpp(3,9): warning C4067: jetons inattendus après la directive du préprocesseur - saut de ligne attendu
+C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\Inherits\ClsEmployee.h(3,10): warning C4067: jetons inattendus après la directive du préprocesseur - saut de ligne attendu
+  (compiler le fichier source 'Inherits.cpp')
+  
+  Inherits.vcxproj -> C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\Inherits\x64\Debug\Inherits.exe

@@ -1,0 +1,51 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\ClsPerson2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44DC9DB0-CDE4-46A7-A3F9-2BC0D41EEA1D}|ClsPerson2.vcxproj|C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\ClsPerson2\\ClsPerson2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{44DC9DB0-CDE4-46A7-A3F9-2BC0D41EEA1D}|ClsPerson2.vcxproj|solutionrelative:ClsPerson2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 272,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClsPerson2.cpp",
+              "DocumentMoniker": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\ClsPerson2\\ClsPerson2.cpp",
+              "RelativeDocumentMoniker": "ClsPerson2.cpp",
+              "ToolTip": "C:\\Users\\charaf eddine jador\\Desktop\\OOPHomeWorks\\ClsPerson2\\ClsPerson2.cpp",
+              "RelativeToolTip": "ClsPerson2.cpp",
+              "ViewState": "AgIAAGkAAAAAAAAAAAAuwG4AAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-11-06T18:16:19.139Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 128,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+﻿  pureVirtualFunction.cpp
+C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\pureVirtualFunction\pureVirtualFunction.cpp(44,12): warning C4930: 'ClsIphone p(void)' : fonction prototypée non appelée (était-ce la définition de variable souhaitée ?)
+  pureVirtualFunction.vcxproj -> C:\Users\charaf eddine jador\Desktop\OOPHomeWorks\pureVirtualFunction\x64\Debug\pureVirtualFunction.exe
